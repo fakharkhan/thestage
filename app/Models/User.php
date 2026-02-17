@@ -49,4 +49,9 @@ class User extends Authenticatable
             'two_factor_confirmed_at' => 'datetime',
         ];
     }
+
+    public function workshops(): \Illuminate\Database\Eloquent\Relations\HasMany
+    {
+        return $this->hasMany(Workshop::class);
+    }
 }
